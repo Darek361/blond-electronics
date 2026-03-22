@@ -1,0 +1,21 @@
+function addToCart(name, price){
+  alert(name + " añadido al carrito");
+}
+
+async function pay(){
+  const res = await fetch('http://localhost:3000/create-checkout-session', {
+    method: 'POST'
+  });
+
+  const data = await res.json();
+
+  const stripe = Stripe(data.publicKey);
+  stripe.redirectToCheckout({ sessionId: data.sessionId });
+}
+
+setInterval(()=>{
+  const viewers = Math.floor(Math.random()*20)+5;
+  document.querySelectorAll('.social-proof').forEach(el=>{
+    el.innerText = `👁️ ${viewers} personas viéndolo`;
+  });
+},3000);

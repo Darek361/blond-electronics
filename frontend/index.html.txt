@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TiendaTech</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header style="display:flex; justify-content:space-between; padding:20px; background:white;">
+  <h1>TiendaTech</h1>
+  <a href="cart.html">🛒 Ver carrito</a>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+  <h2>Tecnología premium sin complicaciones</h2>
+  <p>🚚 Envío 24h · 🔒 Pago seguro · ⭐ +2.000 clientes felices</p>
+</section>
+
+<!-- PRODUCTO -->
+
+<section style="padding:20px;">
+  <div class="product-card">
+    <span class="badge">🔥 Más vendido</span>
+
+```
+<img src="assets/images/product1.jpg" style="width:100%; max-width:300px;">
+
+<h3>Smartphone X</h3>
+
+<p class="price">499€</p>
+
+<p class="social-proof">👁️ 18 personas viéndolo</p>
+
+<button onclick="addToCart('Smartphone X',499)" class="buy-btn">
+  Comprar ahora
+</button>
+```
+
+  </div>
+</section>
+
+<!-- UPSELL -->
+
+<section class="upsell" style="padding:20px;">
+  <h3>Añade protección premium</h3>
+  <p>+19€ · Evita roturas y daños</p>
+  <button onclick="addToCart('Seguro Premium',19)" class="buy-btn">
+    Añadir protección
+  </button>
+</section>
+
+<!-- JS -->
+
+<script src="script.js"></script>
+
+</body>
+</html>

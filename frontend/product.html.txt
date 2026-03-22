@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tienda</title>
+</head>
+<body>
+
+<h1>TiendaTech</h1>
+
+<h2>Smartphone X</h2>
+<p>Precio: 499€</p>
+
+<button>Comprar</button>
+
+</body>
+</html>
